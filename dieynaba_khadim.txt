@@ -1,13 +1,13 @@
-Gestion de Boutique - Pr�sentation du projet
+Gestion de Boutique - Présentation du projet
 
-Membres du bin�me
+Membres du binôme
 HAMADY MARIGO Dieynaba
 NGUER Khadim
 
-1. Pr�sentation des vues de l�application Frontend (React)
+1. Présentation des vues de l'application Frontend (React)
 
-a) Page d�accueil
-Cette page pr�sente l�application et permet d�acc�der aux diff�rentes fonctionnalit�s � travers le navigateur. On a une banni�re au dessous du navigateur et ensuite les diff�rentes cat�gories.
+a) Page d'accueil
+Cette page présente l'application et permet d'accéder aux diff�rentes fonctionnalit�s � travers le navigateur. On a une banni�re au dessous du navigateur et ensuite les diff�rentes cat�gories.
 b) Liste des produits
 Cette page affiche tous les produits avec leur nom, leur prix, leur stock et leur cat�gorie. Avec une icone qui affiche leurs details via un Model
 c) Liste des cat�gories
@@ -22,21 +22,21 @@ Les principales routes sont :
 a. Cat�gories
 * GET /api/categories (Lister)
 * POST /api/categories (Creer)
-* Get/api/categories (detail)
+* Get/api/categories/{id} (detail)
 * PUT /api/categories/{id} (Modifier)
 * DELETE /api/categories/{id} (Supprimer)
 
 b. Produits
 * GET /api/produits (Lister)
 * POST /api/produits (Creer)
-* Get/api/produits (detail)
+* Get/api/produits/{id} (detail)
 * PUT /api/produits/{id} (Modifier)
 * DELETE /api/produits/{id} (Supprimer)
 
 c. Acheteurs
 * GET /api/acheteurs (Lister)
 * POST /api/acheteurs (Creer)
-* Get/api/acheteurs (detail)
+* Get/api/acheteurs[id] (detail)
 * PUT /api/acheteurs/{id} (Modifier)
 * DELETE /api/acheteurs/{id} (Supprimer)
 * POST /api/acheteurs/{id}/acheter
